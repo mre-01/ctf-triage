@@ -1,0 +1,4 @@
+# Core ctf-triage runs with Python 3.10+ standard library only (zero required pip packages).
+# Optional packages below unlock RGBA 0-7 bit-planes, visual 1D Morse, and CTF QR padding/inversion:
+numpy>=1.24.0
+pillow>=10.0.0
