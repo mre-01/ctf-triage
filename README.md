@@ -27,7 +27,7 @@ Instead of trusting file extensions, `ctf-triage` starts every file the way a CT
 ## Quick Start
 
 ```bash
-git clone https://github.com/<your-username>/ctf-triage.git
+git clone https://github.com/mre-01/ctf-triage.git
 cd ctf-triage
 
 # 1. Check which optional system tools are installed on your machine
